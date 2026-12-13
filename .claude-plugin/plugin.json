@@ -1,7 +1,8 @@
 {
   "name": "job-hunt-outreach",
-  "version": "0.2.5",
-  "description": "A job search coach: reviews your CV, finds matching roles from public job listings, plans who to contact, builds a spreadsheet of roles and contacts, and drafts respectful outreach messages (with easy opt-outs) for you to send yourself.",
+  "displayName": "Job Search",
+  "version": "0.2.6",
+  "description": "Job search and recruiter outreach buddy. Matches jobs to your resume or CV, suggests recruiters and hiring managers to contact, writes personalised networking and referral messages you send yourself, and tracks every application and follow-up in a spreadsheet.",
   "author": {
     "name": "Tamanna Gupta | The Fellow Engineer"
   },
@@ -10,10 +11,13 @@
   "license": "CC-BY-4.0",
   "keywords": [
     "job search",
-    "career",
+    "job hunt",
+    "resume",
     "cv",
-    "recruiters",
-    "outreach",
-    "networking"
+    "recruiter outreach",
+    "referrals",
+    "networking",
+    "job tracker",
+    "job applications"
   ]
 }

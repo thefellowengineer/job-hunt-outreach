@@ -1,6 +1,6 @@
-# Job Hunt Outreach
+# Job Search
 
-A job search coach for Claude. It matches roles to your CV, suggests who to contact, and drafts respectful messages that you send yourself.
+A job search and recruiter outreach buddy for Claude. It matches jobs to your resume or CV, suggests recruiters and hiring managers to contact, writes personalised networking and referral messages that you send yourself, and tracks your applications and follow-ups.
 
 ## Use it
 
