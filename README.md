@@ -4,11 +4,11 @@ A Claude plugin that coaches you through a job search: matching roles to your CV
 
 ## What it does
 
-1. **Reviews your profile.** Reads your CV, plus your LinkedIn profile if you export it as a PDF or paste it in. It summarises your strengths and points out quick fixes recruiters will notice.
+1. **Reviews your profile.** Reads your CV, plus your LinkedIn profile if you share it as a PDF or paste in the text. It summarises your strengths and points out quick fixes recruiters will notice.
 2. **Agrees the search with you.** Asks how many roles you want (5 by default), plus role type, level, location and work mode.
 3. **Finds matching roles.** Uses web search, public job listings and companies' own careers pages, reads each posting, and ranks the roles, explaining why each one fits and where the gaps are.
 4. **Recommends who to contact.** For each role it uses ordinary web search to suggest 2–3 relevant people, such as a recruiter for that team or the hiring manager. It gives each person's name, title, a public link and why they're a good contact, and reminds you to check your own network for referrals.
-5. **Builds a spreadsheet.** One row per role, with the posting link, location, pay, fit, gaps, recommended contacts. You can save it as an Excel file.
+5. **Builds a spreadsheet.** One row per role, with the posting link, location, pay, fit, gaps, recommended contacts. It works as a regular spreadsheet in Claude.
 6. **Drafts your messages.** Writes one personalised message at a time for you to review, edit and send yourself.
 7. **Tracks it all.** Ends with an outreach tracker tab covering status, date sent, one follow-up date and opt-outs.
 
@@ -29,11 +29,9 @@ Every message is written so the recipient can easily say no, and the plugin enfo
 - **Relevant contacts only.** It only suggests approaching people whose role relates to the job, or people you already know.
 - **Platform rules.** It reminds you to follow each platform's messaging limits and terms.
 
-## What you need
+## What to bring
 
-- A paid Claude plan
-- Your CV as a PDF or Word file, or your LinkedIn profile exported as a PDF
-- Optional: job links you've already found
+Your CV, or the text of your LinkedIn profile. Any job links you've already found are a helpful extra.
 
 ## Example prompts
 
@@ -50,7 +48,7 @@ Last updated: 13 December 2026
 Job Hunt Outreach is made up only of written instructions: one skill and two reference guides. It has no servers, code, databases, analytics or tracking of its own.
 
 **What it uses**
-- What you share in your Claude conversation: your CV, your exported profile, your job preferences, and any contacts you add.
+- What you share in your Claude conversation: your CV, your profile text, your job preferences, and any contacts you add.
 - Public job information: job postings and company careers pages found through Claude's normal web search.
 - Public professional information about suggested contacts: only each person's name, professional title, company and a public link, for at most 2–3 people per role, found through ordinary web search.
 
@@ -78,15 +76,15 @@ For questions about this policy, use the support link below.
 - **A job link doesn't open or the role has closed.** Postings change quickly. Ask Claude to recheck the listing on the company's careers page.
 - **It won't send messages for me.** That's by design. The plugin drafts each message, and you send it yourself.
 - **A recommended contact looks out of date.** Search results can lag behind job moves. Check the person's current role before messaging, or ask Claude for an alternative.
-- **I don't have my LinkedIn profile as a file.** On LinkedIn, open your profile, choose "More" and then "Save to PDF", or paste the text into the chat.
+- **I don't have my LinkedIn profile as a file.** Just paste the text of your profile into the chat instead.
 
 ## Support
 
-Report problems or suggest improvements by opening an issue at [github.com/thefellowengineer/job-hunt-outreach/issues](https://github.com/thefellowengineer/job-hunt-outreach/issues).
+Report problems or suggest improvements on the [project's issues page](https://github.com/thefellowengineer/job-hunt-outreach/issues).
 
 ## Contents
 
-One skill, job-hunt-outreach, with two reference guides: a spreadsheet layout and an outreach message guide. There's no code, servers or executable files.
+One skill with two reference guides: a spreadsheet layout and an outreach message guide. It's written instructions only.
 
 ## Licence
 

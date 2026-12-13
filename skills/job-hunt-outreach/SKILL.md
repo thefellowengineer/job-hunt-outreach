@@ -24,7 +24,7 @@ A six-stage coaching workflow that takes someone from "here's my CV" to a spread
 
 ## Stage 1: Understand the candidate
 
-1. Read the user's CV if it's attached. For their LinkedIn profile, ask them to export it (LinkedIn's "Save to PDF" option) or paste the text. Don't browse their profile to collect it.
+1. Read the user's CV if it's attached. For their LinkedIn profile, ask them to share it as a PDF or paste the text. Don't browse their profile to collect it.
 2. Summarise briefly: current and past roles, years of experience, domain strengths, and standout evidence such as recommendations or metrics.
 3. Point out quick wins that recruiters will notice: thin or missing experience descriptions, overlapping roles, generic top skills, stale certifications, typos. The user makes any changes themselves.
 
