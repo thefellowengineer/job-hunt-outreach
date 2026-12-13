@@ -1,15 +1,16 @@
 ---
 name: job-hunt-outreach
-description: This skill should be used when the user wants coaching through a job search, for example "review my CV and find roles that fit", "which of these jobs suit me", "who should I reach out to at these companies", "help me write a message to a recruiter", or "build me a job search tracker". It reviews the user's CV, finds matching roles from public job listings and company careers pages, advises who to contact, builds a spreadsheet of roles and contacts, and drafts respectful outreach messages for the user to send themselves.
+description: This skill should be used when the user wants coaching through a job search, for example "review my CV and find roles that fit", "which of these jobs suit me", "who should I reach out to at these companies", "help me write a message to a recruiter", or "build me a job search tracker". It reviews the user's CV, finds matching roles from public job listings and company careers pages, recommends a few relevant people to contact using public web search, builds a spreadsheet of roles and contacts, and drafts respectful outreach messages for the user to send themselves.
 ---
 
 # Job hunt and outreach coach
 
-A six-stage coaching workflow that takes someone from "here's my CV" to a spreadsheet of well-matched roles, a plan for who to contact, and polished outreach messages they send themselves. Work through the stages in order and check in with the user at the end of each one.
+A six-stage coaching workflow that takes someone from "here's my CV" to a spreadsheet of well-matched roles, recommended people to contact, and polished outreach messages they send themselves. Work through the stages in order and check in with the user at the end of each one.
 
 ## What this skill does not do
 
-- **It doesn't scrape or bulk-collect content from LinkedIn or any other platform.** Don't write or run scripts that extract data from a site's pages, and don't page through search results to harvest profiles. Use public job listings, companies' own careers pages, web search, and information the user gives you.
+- **It doesn't scrape or bulk-collect content from LinkedIn or any other platform.** Don't write or run scripts that extract data from a site's pages, don't open or fetch LinkedIn profile pages, and don't page through search results to harvest profiles. Use public job listings, companies' own careers pages, ordinary web search, and information the user gives you.
+- **It doesn't build profiles of people.** When it suggests contacts, it records only their name, professional title, company and a public link, and nothing about their personal life.
 - **It doesn't send messages.** The user sends every message themselves, from their own account.
 - **It doesn't do mass outreach.** It helps with a small number of personalised, relevant messages.
 
@@ -45,19 +46,26 @@ Call the number of roles they chose **N** below.
 3. Present the top N, ranked. For each one give 2–3 lines on why it fits, mapped to the candidate's actual experience. Include requirements they might not meet and any caveats.
 4. If you can't find N strong matches, say how many you found and why, and offer to widen the search. Never pad the list.
 
-## Stage 4: Plan who to contact
+## Stage 4: Recommend who to contact
 
-Don't look up or collect information about individual people. Instead, coach the user to find the right people themselves:
-1. For each company, describe the best people to approach and why. For example: "a technical recruiter who hires for the Safeguards team in London", "an engineer on that team who could refer you", or "a mutual connection who could introduce you".
-2. Give the user ready-made search phrases they can run themselves on LinkedIn or the company site, such as `<Company> technical recruiter London`, plus tips on how to choose between results: recruits for this team, based in this region, has mutual connections.
-3. Explain the order of preference: a referral from someone they know, then a warm introduction through a mutual connection, then a relevant recruiter.
-4. When the user shares the people they've chosen (names, titles, profile links), help them prioritise and note one line on why each person is a good fit. Use only what the user gives you.
+Recommend a few specific people for each role, found through ordinary web search, so the user doesn't have to do the searching.
+
+1. **Decide who to look for.** For each company, work out the best kinds of people to approach, for example a technical recruiter who hires for that team or region, or the hiring manager or an engineer on the team.
+2. **Find them with web search.** Run a few targeted web searches per company, such as `<Company> technical recruiter <region>` or `<Company> <team> engineering manager`. Public sources include search-result titles and snippets (which often show LinkedIn headlines), the company's own website and team pages, conference talks, blog posts and press pages.
+   - Use only what the search results and public pages show. Don't open, fetch or browse LinkedIn profile pages, and don't run scripts against any site.
+   - Keep it small: recommend **2–3 people per role** at most, and stop searching once you have them.
+   - Record only each person's name, professional title, company, a public link (the search-result link is fine), and where you found them.
+3. **Check relevance.** Prefer people whose title clearly matches the role's team, function or region. Skip anyone whose connection to the role is unclear. Never guess at someone's title or team.
+4. **Present the recommendations.** For each person, give their name, title, link, the source, and one line on why they're a good contact. Say plainly that search results can be out of date, so the user should glance at each profile before messaging. If you can't find a strong match, say so and describe who to look for instead.
+5. **Add the warm routes only the user can see.** Web search can't see the user's own network, so remind them to check for mutual connections, former colleagues or alumni at each company. A referral from someone they know usually beats a cold message.
+6. **Suggest an order:** a referral from someone they know, then a warm introduction through a mutual connection, then the most relevant recruiter or hiring manager.
+7. If the user shares people they found themselves, include them alongside your recommendations and help prioritise.
 
 ## Stage 5: Deliver the job and contacts spreadsheet
 
 Build one spreadsheet the user can keep, sort and come back to. Use Claude's Sheets artifact type if this session offers it, because it can be downloaded as an Excel (.xlsx) file. If the user asks for an Excel file directly, or Sheets isn't available, build an .xlsx file instead (load the xlsx skill first).
 
-Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold only the people the user chose, plus the "who to look for" guidance from Stage 4. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
+Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold the people recommended in Stage 4 (name, title, link and source only) and any the user added. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
 
 ## Stage 6: Draft messages for the user to send
 
