@@ -1,10 +1,12 @@
 {
   "name": "job-hunt-outreach",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "A job search coach: reviews your CV, finds matching roles from public job listings, plans who to contact, builds a spreadsheet of roles and contacts, and drafts respectful outreach messages (with easy opt-outs) for you to send yourself.",
   "author": {
     "name": "Tamanna Gupta | The Fellow Engineer"
   },
+  "homepage": "https://github.com/thefellowengineer/job-hunt-outreach",
+  "repository": "https://github.com/thefellowengineer/job-hunt-outreach",
   "license": "CC-BY-4.0",
   "keywords": [
     "job search",

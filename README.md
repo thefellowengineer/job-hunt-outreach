@@ -80,7 +80,7 @@ For questions about this policy, use the support link below.
 
 ## Support
 
-Report problems or suggest improvements on the [project's issues page](https://github.com/thefellowengineer/job-hunt-outreach/issues).
+Report problems or suggest improvements through the Issues tab of this plugin's repository, linked from the listing.
 
 ## Contents
 
