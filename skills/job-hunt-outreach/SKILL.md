@@ -9,7 +9,7 @@ A six-stage coaching workflow that takes someone from "here's my CV" to a spread
 
 ## What this skill does not do
 
-- **It doesn't scrape or bulk-collect content from LinkedIn or any other platform.** Don't write or run scripts that extract data from a site's pages, don't open or fetch LinkedIn profile pages, and don't page through search results to harvest profiles. Use public job listings, companies' own careers pages, ordinary web search, and information the user gives you.
+- **It doesn't scrape or bulk-collect content from LinkedIn or any other platform.** Don't write or run code that extracts data from a site's pages, don't open or fetch LinkedIn profile pages, and don't page through search results to harvest profiles. Use public job listings, companies' own careers pages, ordinary web search, and information the user gives you.
 - **It doesn't build profiles of people.** When it suggests contacts, it records only their name, professional title, company and a public link, and nothing about their personal life.
 - **It doesn't send messages.** The user sends every message themselves, from their own account.
 - **It doesn't do mass outreach.** It helps with a small number of personalised, relevant messages.
@@ -52,7 +52,7 @@ Recommend a few specific people for each role, found through ordinary web search
 
 1. **Decide who to look for.** For each company, work out the best kinds of people to approach, for example a technical recruiter who hires for that team or region, or the hiring manager or an engineer on the team.
 2. **Find them with web search.** Run a few targeted web searches per company, such as `<Company> technical recruiter <region>` or `<Company> <team> engineering manager`. Public sources include search-result titles and snippets (which often show LinkedIn headlines), the company's own website and team pages, conference talks, blog posts and press pages.
-   - Use only what the search results and public pages show. Don't open, fetch or browse LinkedIn profile pages, and don't run scripts against any site.
+   - Use only what the search results and public pages show. Don't open, fetch or browse LinkedIn profile pages, and don't run code against any site.
    - Keep it small: recommend **2–3 people per role** at most, and stop searching once you have them.
    - Record only each person's name, professional title, company, a public link (the search-result link is fine), and where you found them.
 3. **Check relevance.** Prefer people whose title clearly matches the role's team, function or region. Skip anyone whose connection to the role is unclear. Never guess at someone's title or team.
@@ -63,7 +63,7 @@ Recommend a few specific people for each role, found through ordinary web search
 
 ## Stage 5: Deliver the job and contacts spreadsheet
 
-Build one spreadsheet the user can keep, sort and come back to. Use Claude's Sheets artifact type if this session offers it, because it can be downloaded as an Excel (.xlsx) file. If the user asks for an Excel file directly, or Sheets isn't available, build an .xlsx file instead (load the xlsx skill first).
+Build one spreadsheet the user can keep, sort and come back to. Use Claude's Sheets artifact type if this session offers it, because the user can save it as an Excel file. If the user asks for an Excel file directly, or Sheets isn't available, create an Excel spreadsheet instead, following any spreadsheet skill this session offers.
 
 Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold the people recommended in Stage 4 (name, title, link and source only) and any the user added. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
 

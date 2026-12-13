@@ -8,7 +8,7 @@ A Claude plugin that coaches you through a job search: matching roles to your CV
 2. **Agrees the search with you.** Asks how many roles you want (5 by default), plus role type, level, location and work mode.
 3. **Finds matching roles.** Uses web search, public job listings and companies' own careers pages, reads each posting, and ranks the roles, explaining why each one fits and where the gaps are.
 4. **Recommends who to contact.** For each role it uses ordinary web search to suggest 2–3 relevant people, such as a recruiter for that team or the hiring manager. It gives each person's name, title, a public link and why they're a good contact, and reminds you to check your own network for referrals.
-5. **Builds a spreadsheet.** One row per role, with the posting link, location, pay, fit, gaps, recommended contacts. It downloads as Excel.
+5. **Builds a spreadsheet.** One row per role, with the posting link, location, pay, fit, gaps, recommended contacts. You can save it as an Excel file.
 6. **Drafts your messages.** Writes one personalised message at a time for you to review, edit and send yourself.
 7. **Tracks it all.** Ends with an outreach tracker tab covering status, date sent, one follow-up date and opt-outs.
 
@@ -43,12 +43,34 @@ Every message is written so the recipient can easily say no, and the plugin enfo
 - "Draft a short connection note to the technical recruiter at Contoso Cloud for the Staff Software Engineer role. Keep it under 300 characters, mention my 6 years working on trust and safety systems, and make it easy for them to say no. Show it to me before anything else so I can tweak the wording."
 - "Put everything so far into a spreadsheet I can keep: one row per role with the job link, location, pay, why it's a match and who I'm planning to contact. Then add an outreach tracker tab with who I've messaged, when, the follow-up date, and mark anyone who said no as opted out."
 
-## Data handling and privacy
+## Privacy policy
 
-- The plugin uses only what you share in the conversation and public job information from the web.
-- It doesn't send data to any service of its own, and it has no servers or scripts.
-- The spreadsheet it creates belongs to you, in your Claude account.
-- Full details are in the [privacy policy](https://github.com/thefellowengineer/job-hunt-outreach/blob/main/PRIVACY.md).
+Last updated: 13 December 2026
+
+Job Hunt Outreach is made up only of written instructions: one skill and two reference guides. It has no servers, code, databases, analytics or tracking of its own.
+
+**What it uses**
+- What you share in your Claude conversation: your CV, your exported profile, your job preferences, and any contacts you add.
+- Public job information: job postings and company careers pages found through Claude's normal web search.
+- Public professional information about suggested contacts: only each person's name, professional title, company and a public link, for at most 2–3 people per role, found through ordinary web search.
+
+**What it doesn't do**
+- It doesn't collect, scrape or store content from LinkedIn or any other platform, and it never opens LinkedIn profile pages.
+- It doesn't build profiles of people or gather personal details such as contact information or anything about their personal lives.
+- It doesn't send messages on your behalf.
+- It doesn't send your data to the plugin author or to any third-party service.
+
+**Where your data goes and how long it's kept**
+The plugin author never receives or sees your data. Everything stays in your Claude account and is handled under Anthropic's privacy policy and your account settings. That includes your conversations and any spreadsheet Claude creates for you. Deleting the conversation or spreadsheet in Claude removes it according to Anthropic's retention policy.
+
+**Protecting the people you contact**
+Messages are personalised and relevant only. Every first message includes an easy way to decline, there's at most one follow-up, and anyone who declines is marked "Opted out (do not contact)" and never contacted again.
+
+**Children**
+This plugin is intended for adults looking for work and isn't intended for anyone under 18.
+
+**Contact**
+For questions about this policy, use the support link below.
 
 ## Troubleshooting
 
@@ -64,7 +86,7 @@ Report problems or suggest improvements by opening an issue at [github.com/thefe
 
 ## Contents
 
-One skill, `job-hunt-outreach`, with two reference guides: a spreadsheet layout and an outreach message guide. There are no scripts, servers or executable files.
+One skill, job-hunt-outreach, with two reference guides: a spreadsheet layout and an outreach message guide. There's no code, servers or executable files.
 
 ## Licence
 
