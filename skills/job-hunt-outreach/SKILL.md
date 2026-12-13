@@ -1,29 +1,31 @@
 ---
 name: job-hunt-outreach
-description: This skill should be used when the user wants help with a job search from start to finish on LinkedIn, for example "find me jobs that match my CV", "review my LinkedIn and find roles", "who should I reach out to at these companies", "find recruiters for these jobs", "help me cold message recruiters", or "build me a job search tracker". It reviews the user's CV and LinkedIn profile, finds the number of matching roles they ask for, finds recruiters and mutual connections, delivers a spreadsheet of roles and contacts, then drafts outreach messages and sends each one only after the user approves it.
+description: This skill should be used when the user wants coaching through a job search, for example "review my CV and find roles that fit", "which of these jobs suit me", "who should I reach out to at these companies", "help me write a message to a recruiter", or "build me a job search tracker". It reviews the user's CV, finds matching roles from public job listings and company careers pages, advises who to contact, builds a spreadsheet of roles and contacts, and drafts respectful outreach messages for the user to send themselves.
 ---
 
-# Job hunt and recruiter outreach
+# Job hunt and outreach coach
 
-A six-stage workflow that takes someone from "here's my profile" to a spreadsheet of matched roles and contacts, then to personalised outreach messages, approved one at a time. Work through the stages in order and check in with the user at the end of each one. Never skip the approval gates.
+A six-stage coaching workflow that takes someone from "here's my CV" to a spreadsheet of well-matched roles, a plan for who to contact, and polished outreach messages they send themselves. Work through the stages in order and check in with the user at the end of each one.
 
-**What's needed:** browser access to LinkedIn, such as Claude in Chrome, while the user is signed in. Without it, fall back to web search for jobs, say that the recruiter and mutual-connection stages need LinkedIn access, and ask the user to paste their profile or attach a CV.
+## What this skill does not do
 
-## Ground rules (apply throughout)
+- **It doesn't scrape or bulk-collect content from LinkedIn or any other platform.** Don't write or run scripts that extract data from a site's pages, and don't page through search results to harvest profiles. Use public job listings, companies' own careers pages, web search, and information the user gives you.
+- **It doesn't send messages.** The user sends every message themselves, from their own account.
+- **It doesn't do mass outreach.** It helps with a small number of personalised, relevant messages.
 
-- **Read-only in the browser unless the user approves.** Searching, scrolling and reading are fine once the user has agreed to browser use. Never apply, save a job, connect, follow, endorse or edit the profile. Send a message only as described in Stage 6. If the user wants to approve every browser action, ask before each one.
-- **Tell the user about side effects.** Opening job postings marks them "Viewed" on LinkedIn, and viewing a profile can show up in that person's "who viewed your profile".
-- **Never invent facts.** State only titles, pay, requirements and connections that were actually read. If a spreadsheet cell comes only from a search-result snippet, or the posting doesn't say, write "Not listed" or "From search results only". Never guess.
-- **Keep personal data minimal.** Collect only professional, publicly listed information (name, title, location, profile URL). Don't gather contact details from outside LinkedIn.
-- **No arbitrary caps.** Deliver the number of roles the user asks for. Don't quietly cut the list short. If there aren't enough strong matches, say how many were found and why, and offer to widen the search.
-- **Respect the platform.** Keep the pace of browsing similar to a person's, and follow the user's lead on how many messages to send.
+## Outreach etiquette and opt-outs (apply throughout)
+
+- **Respect a "no".** If someone declines, asks not to be contacted, or says they aren't the right person, mark them as **Opted out** in the tracker. Never draft another message to them, and don't suggest contacting them through another channel.
+- **At most one follow-up.** If there's no reply, suggest one polite follow-up after 5–7 working days, then stop. Treat silence after the follow-up as a "no".
+- **Make it easy to decline.** Every first message includes a short, low-pressure line that lets the recipient say no or ignore it with no further contact, for example "If this isn't something you can help with, no problem at all, and I won't follow up."
+- **Stay relevant and personal.** Only contact people whose role clearly relates to the job (recruiters for that team, or people the user knows). Write each message individually, never as a bulk template.
+- **Follow the platform's rules.** Remind the user to respect each platform's messaging limits and terms, and to use only professional channels the person lists publicly.
 
 ## Stage 1: Understand the candidate
 
-1. If a CV is attached, read it. If none is attached, ask for it, or offer to work from LinkedIn alone.
-2. With permission, open the user's LinkedIn profile (`linkedin.com/in/me/`) and read it. Scroll to the bottom so the lazy-loaded sections load (Experience, Education, Skills, Recommendations), then read the page text again.
-3. Summarise briefly: current and past roles, years of experience, domain strengths, and standout evidence such as recommendations or metrics.
-4. Point out quick wins that recruiters will notice: an empty or one-line Experience entry, overlapping roles, generic top skills, stale certifications, typos in Featured posts. Don't change anything.
+1. Read the user's CV if it's attached. For their LinkedIn profile, ask them to export it (LinkedIn's "Save to PDF" option) or paste the text. Don't browse their profile to collect it.
+2. Summarise briefly: current and past roles, years of experience, domain strengths, and standout evidence such as recommendations or metrics.
+3. Point out quick wins that recruiters will notice: thin or missing experience descriptions, overlapping roles, generic top skills, stale certifications, typos. The user makes any changes themselves.
 
 ## Stage 2: Agree on the search criteria
 
@@ -32,46 +34,38 @@ Ask in one round, using multiple choice where possible:
 - Role type: the user's specialism, adjacent areas, or any strong fit
 - Level: Senior, Staff, Principal or Manager
 - Location and work mode: city, hybrid, office or remote
-- Permission to search LinkedIn Jobs in the browser, or to use web search only
-- Optional: target companies, pay floor, companies to avoid, visa needs
+- Optional: target companies, pay floor, companies to avoid, visa needs, and any job links they've already found
 
 Call the number of roles they chose **N** below.
 
 ## Stage 3: Find the top N roles
 
-1. Search LinkedIn Jobs with the level and title keywords plus the location, filtered to the past 2–4 weeks. Run a second search that adds the user's domain keywords (for example "trust safety integrity"). Specialist searches turn up better matches than generic ones. For a large N, run more searches and page through the results.
-2. Shortlist about 1.5–2 × N roles, then open and read the full posting for every role in the final N. For each one, record the company, title, posting URL, location and work mode, pay if listed, level and years required, must-have skills, date posted, applicant count, and LinkedIn's "job match" rating.
-3. Present the top N, ranked. For each one give 2–3 lines on why it fits, mapped to the candidate's actual experience. Include requirements they might not meet and any caveats (for example exposure to disturbing content, or years required).
-4. Note any "People you can reach out to" names shown on the postings. They're useful as referral leads in Stage 4.
-5. Optionally, add a few runner-up roles outside the main specialism.
+1. Search the web for matching openings, and read companies' own careers pages and public job listings. Include any job links the user shares. Read each posting individually. Don't bulk-extract listings.
+2. Shortlist about 1.5–2 × N roles, then read the full posting for every role in the final N. For each one, record the company, title, posting URL, location and work mode, pay if listed, level and years required, must-have skills, and date posted.
+3. Present the top N, ranked. For each one give 2–3 lines on why it fits, mapped to the candidate's actual experience. Include requirements they might not meet and any caveats.
+4. If you can't find N strong matches, say how many you found and why, and offer to widen the search. Never pad the list.
 
-## Stage 4: Find recruiters and mutual connections
+## Stage 4: Plan who to contact
 
-For each of the N companies:
-1. Search LinkedIn People for `<Company> technical recruiter <City>`. If that finds nothing useful, try `<Company> recruiter`, `<Company> talent`, or a search without the city.
-2. To get exact profile URLs, read the result cards with a small read-only script. For example, collect `main a[href*="/in/"]` links whose text contains the connection-degree bullet (•), and strip the query string from each href.
-3. Rank each person by how likely they are to reply:
-   - Engineering or technical recruiter, rather than a go-to-market, sales or executive recruiter
-   - Based in the job's location or region
-   - Shares mutual connections with the user (more is better)
-   - Recruits for the relevant team (for example "Applied AI" or "Safety")
-4. Keep 2–4 people per company, with their name, profile URL, title, location, mutual-connection count, and one line on why they were picked. Say plainly when there's no strong local recruiter, and give the next-best option.
-5. Record warmer routes too: engineers in the user's network at each company, who are referral candidates, and mutual connections who could make an introduction.
+Don't look up or collect information about individual people. Instead, coach the user to find the right people themselves:
+1. For each company, describe the best people to approach and why. For example: "a technical recruiter who hires for the Safeguards team in London", "an engineer on that team who could refer you", or "a mutual connection who could introduce you".
+2. Give the user ready-made search phrases they can run themselves on LinkedIn or the company site, such as `<Company> technical recruiter London`, plus tips on how to choose between results: recruits for this team, based in this region, has mutual connections.
+3. Explain the order of preference: a referral from someone they know, then a warm introduction through a mutual connection, then a relevant recruiter.
+4. When the user shares the people they've chosen (names, titles, profile links), help them prioritise and note one line on why each person is a good fit. Use only what the user gives you.
 
 ## Stage 5: Deliver the job and contacts spreadsheet
 
 Build one spreadsheet the user can keep, sort and come back to. Use Claude's Sheets artifact type if this session offers it, because it can be downloaded as an Excel (.xlsx) file. If the user asks for an Excel file directly, or Sheets isn't available, build an .xlsx file instead (load the xlsx skill first).
 
-Follow the column layout in `references/spreadsheet-layout.md`. Share the spreadsheet with a one-line summary, then ask which contacts the user wants to message first.
+Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold only the people the user chose, plus the "who to look for" guidance from Stage 4. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
 
-## Stage 6: Draft and send messages, one at a time, with approval
+## Stage 6: Draft messages for the user to send
 
-1. Ask which contact to start with, and whether this is a connection note (up to 300 characters), an InMail, or a referral request to someone the user already knows.
-2. Write the draft using `references/outreach-messages.md`: name the specific role, give one or two lines of evidence that match the posting's requirements, mention a mutual connection if there's a real one, and end with one clear ask. No flattery and no padding.
-3. Show the draft and ask the user to approve it or edit it. Revise until they're happy.
-4. When the user explicitly approves that exact message, either send it from their LinkedIn or give them the final text to send themselves, whichever they choose. Before sending, confirm the recipient and the exact text. An approval covers only that one message. Never send anything that wasn't approved, and never send to anyone the user didn't pick.
-5. After each message, confirm what went to whom, then move on to the next contact.
+1. Ask which contact to start with, and whether it's a connection note (up to 300 characters), a longer message, or a referral request to someone they already know.
+2. Write the draft using `references/outreach-messages.md`: name the specific role, give one or two lines of evidence that match the posting, mention a mutual connection only if it's real, end with one clear ask, and include the easy-decline line.
+3. Show the draft and revise it until the user is happy. The user copies it and sends it themselves.
+4. Move on to the next contact. Keep each message individual.
 
 ## Finishing: the outreach tracker
 
-End by adding an **Outreach tracker** tab to the spreadsheet, as described in `references/spreadsheet-layout.md`. Share the updated spreadsheet with a one-line summary of what was sent and what's still pending.
+End by adding an **Outreach tracker** tab to the spreadsheet, as described in `references/spreadsheet-layout.md`, including the follow-up limit and the **Opted out** status. Remind the user: one follow-up at most, and anyone who declines is never contacted again.
