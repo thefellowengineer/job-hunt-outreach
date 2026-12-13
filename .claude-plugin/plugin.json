@@ -1,7 +1,6 @@
 {
   "name": "job-hunt-outreach",
-  "displayName": "Job Search",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "Job search and recruiter outreach buddy. Matches jobs to your resume or CV, suggests recruiters and hiring managers to contact, writes personalised networking and referral messages you send yourself, and tracks every application and follow-up in a spreadsheet.",
   "author": {
     "name": "Tamanna Gupta | The Fellow Engineer"
