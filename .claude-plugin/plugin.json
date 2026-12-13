@@ -1,0 +1,17 @@
+{
+  "name": "job-hunt-outreach",
+  "version": "0.1.0",
+  "description": "Job search from start to finish on LinkedIn: review your CV and profile, find matching roles, find recruiters and mutual connections, get a spreadsheet of roles and contacts, then draft outreach messages and send each one only after you approve it.",
+  "author": {
+    "name": "Tamanna Gupta | The Fellow Engineer"
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "job search",
+    "linkedin",
+    "recruiters",
+    "outreach",
+    "career",
+    "networking"
+  ]
+}
