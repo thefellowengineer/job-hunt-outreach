@@ -50,7 +50,8 @@ Ask in one round, using multiple choice where possible:
 - Role type: the user's specialism, adjacent areas, or any strong fit
 - Level: Senior, Staff, Principal or Manager
 - Location and work mode: city, hybrid, office or remote
-- Optional: target companies, pay floor, companies to avoid, visa needs, and any job links they've already found
+- **Right to work:** do they already have the right to work in the target location, or will they need visa sponsorship?
+- Optional: target companies, pay floor, companies to avoid, and any job links they've already found
 - **How they'd like to share their LinkedIn profile**, so you can review it in Stage 3. Make clear it's their choice:
   - **View it together in the browser.** If Claude in Chrome is available, the user opens their own profile and you read that page with them. Only read the user's own profile: don't click, edit, scroll through other pages, visit anyone else's profile or run code on the site, and ask before each browser action.
   - **Export it as a PDF** (from their profile's "More" menu, "Save to PDF") or paste the text.
@@ -71,12 +72,14 @@ Review the user's LinkedIn profile against the roles they're targeting, using th
 
 1. Search the web for matching openings, and read companies' own careers pages and public job listings. Include any job links the user shares. Read each posting individually. Don't bulk-extract listings.
 2. Shortlist about 1.5–2 × N roles, then read the full posting for every role in the final N. For each one, record the company, title, posting URL, location and work mode, pay if listed, level and years required, must-have skills, and date posted.
+   - If the user needs visa sponsorship, check each posting for what it says about sponsorship. Prefer roles that offer it, and record "Sponsorship: offered", "not offered" or "not stated" for each role. Never assume a company sponsors when the posting doesn't say so.
 3. Present the top N, ranked. For each one give 2–3 lines on why it fits, mapped to the candidate's actual experience. Include requirements they might not meet and any caveats.
 4. If you can't find N strong matches, say how many you found and why, and offer to widen the search. Never pad the list.
+5. Then go straight on to Stage 5 for the roles you've presented. Tell the user you're now looking for people they could contact. Don't wait to be asked, and don't skip it.
 
 ## Stage 5: Recommend who to contact
 
-Recommend a few specific people for each role, found through ordinary web search, so the user doesn't have to do the searching.
+Recommend a few specific people for each role, found through ordinary web search, so the user doesn't have to do the searching. **This stage is required.** Run the contact searches for every role in the top N, one company at a time, before building the spreadsheet. Don't replace the search with general advice such as "look for a recruiter at this company".
 
 1. **Decide who to look for.** For each company, work out the best kinds of people to approach, for example a technical recruiter who hires for that team or region, or the hiring manager or an engineer on the team.
 2. **Find them with web search.** Run a few targeted web searches per company, such as `<Company> technical recruiter <region>` or `<Company> <team> engineering manager`. Public sources include search-result titles and snippets (which often show LinkedIn headlines), the company's own website and team pages, conference talks, blog posts and press pages.
@@ -84,7 +87,7 @@ Recommend a few specific people for each role, found through ordinary web search
    - Keep it small: recommend **2–3 people per role** at most, and stop searching once you have them.
    - Record only each person's name, professional title, company, a public link (the search-result link is fine), and where you found them.
 3. **Check relevance.** Prefer people whose title clearly matches the role's team, function or region. Skip anyone whose connection to the role is unclear. Never guess at someone's title or team.
-4. **Present the recommendations.** For each person, give their name, title, link, the source, and one line on why they're a good contact. Say plainly that search results can be out of date, so the user should glance at each profile before messaging. If you can't find a strong match, say so and describe who to look for instead.
+4. **Present the recommendations.** For each person, give their name, title, link, the source, and one line on why they're a good contact. Say plainly that search results can be out of date, so the user should glance at each profile before messaging. If a company's searches find no strong match, say so for that role, note which searches you ran, and describe who to look for instead. Only do this after you've actually searched.
 5. **Add the warm routes only the user can see.** Web search can't see the user's own network, so remind them to check for mutual connections, former colleagues or alumni at each company. A referral from someone they know usually beats a cold message.
 6. **Suggest an order:** a referral from someone they know, then a warm introduction through a mutual connection, then the most relevant recruiter or hiring manager.
 7. If the user shares people they found themselves, include them alongside your recommendations and help prioritise.
@@ -93,7 +96,7 @@ Recommend a few specific people for each role, found through ordinary web search
 
 Build one spreadsheet the user can keep, sort and come back to. Use Claude's Sheets artifact type if this session offers it, because the user can save it as an Excel file. If the user asks for an Excel file directly, or Sheets isn't available, create an Excel spreadsheet instead, following any spreadsheet skill this session offers.
 
-Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold the people recommended in Stage 5 (name, title, link and source only) and any the user added. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
+Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold the people recommended in Stage 5 (name, title, link and source only) and any the user added. Every role row must list its recommended contacts, or say "No strong match found" with the searches tried. Don't build the spreadsheet with empty contact columns because the search was skipped. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
 
 ## Stage 7: Draft messages for the user to send
 

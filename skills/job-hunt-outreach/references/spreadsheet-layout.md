@@ -16,7 +16,8 @@ One row per role, in rank order.
 | Date posted | As shown on the posting, or "Not listed" |
 | Why it's a match | 1–2 sentences tied to the candidate's real experience |
 | Gaps or caveats | Requirements they may not meet, content warnings, office days |
-| Recommended contacts | 2–3 people found through web search: name, title, public link and source |
+| Visa sponsorship | Only if the user needs sponsorship: "Offered", "Not offered" or "Not stated", as the posting says |
+| Recommended contacts | 2–3 people found through web search in Stage 5: name, title, public link and source. If none were found, write "No strong match found" and the searches tried |
 | Warm routes to check | Reminder to look for mutual connections, former colleagues or alumni at the company |
 | Recommended first contact | The best person to message first, and why |
 | Notes | Anything else useful |
