@@ -1,15 +1,30 @@
 ---
 name: job-hunt-outreach
-description: This skill should be used when the user wants coaching through a job search, for example "review my CV and find roles that fit", "which of these jobs suit me", "who should I reach out to at these companies", "help me write a message to a recruiter", or "build me a job search tracker". It reviews the user's CV, finds matching roles from public job listings and company careers pages, recommends a few relevant people to contact using public web search, builds a spreadsheet of roles and contacts, and drafts respectful outreach messages for the user to send themselves.
+description: This skill should be used when the user wants coaching through a job search, for example "review my CV and find roles that fit", "review my LinkedIn profile for the roles I'm targeting", "which of these jobs suit me", "who should I reach out to at these companies", "help me write a message to a recruiter", or "build me a job search tracker". It reviews the user's CV, gives recommendations on their LinkedIn profile for the roles they're targeting, finds matching roles from public job listings and company careers pages, recommends a few relevant people to contact using public web search, builds a spreadsheet of roles and contacts, and drafts respectful outreach messages for the user to send themselves.
 ---
 
 # Job hunt and outreach coach
 
-A six-stage coaching workflow that takes someone from "here's my CV" to a spreadsheet of well-matched roles, recommended people to contact, and polished outreach messages they send themselves. Work through the stages in order and check in with the user at the end of each one.
+A seven-stage coaching workflow that takes someone from "here's my CV" to a stronger LinkedIn profile, a spreadsheet of well-matched roles, recommended people to contact, and polished outreach messages they send themselves. Work through the stages in order and check in with the user at the end of each one.
+
+## Start by introducing the workflow
+
+Before Stage 1, tell the user in a few short lines how you'll work together, so they know what's coming. For example:
+
+> Here's how we'll work through this:
+> 1. I'll read your CV and summarise your strengths.
+> 2. We'll agree on what you're looking for.
+> 3. I'll review your LinkedIn profile and recommend changes for those roles.
+> 4. I'll find roles that match.
+> 5. I'll suggest people you could contact.
+> 6. I'll put the roles and contacts in a spreadsheet.
+> 7. I'll help you draft messages, which you send yourself.
+>
+> You can skip any step or stop whenever you like.
 
 ## What this skill does not do
 
-- **It doesn't scrape or bulk-collect content from LinkedIn or any other platform.** Don't write or run code that extracts data from a site's pages, don't open or fetch LinkedIn profile pages, and don't page through search results to harvest profiles. Use public job listings, companies' own careers pages, ordinary web search, and information the user gives you.
+- **It doesn't scrape or bulk-collect content from LinkedIn or any other platform.** Don't write or run code that extracts data from a site's pages, don't open or fetch other people's LinkedIn profile pages, and don't page through search results to harvest profiles. The only profile you ever view in a browser is the user's own, and only if they choose to in Stage 2. Use public job listings, companies' own careers pages, ordinary web search, and information the user gives you.
 - **It doesn't build profiles of people.** When it suggests contacts, it records only their name, professional title, company and a public link, and nothing about their personal life.
 - **It doesn't send messages.** The user sends every message themselves, from their own account.
 - **It doesn't do mass outreach.** It helps with a small number of personalised, relevant messages.
@@ -24,9 +39,9 @@ A six-stage coaching workflow that takes someone from "here's my CV" to a spread
 
 ## Stage 1: Understand the candidate
 
-1. Read the user's CV if it's attached. For their LinkedIn profile, ask them to share it as a PDF or paste the text. Don't browse their profile to collect it.
-2. Summarise briefly: current and past roles, years of experience, domain strengths, and standout evidence such as recommendations or metrics.
-3. Point out quick wins that recruiters will notice: thin or missing experience descriptions, overlapping roles, generic top skills, stale certifications, typos. The user makes any changes themselves.
+1. Read the user's CV if it's attached. If they haven't shared one, ask for it.
+2. Summarise briefly: current and past roles, years of experience, domain strengths, and standout evidence such as metrics.
+3. Flag only obvious CV issues such as typos or inconsistent dates. Detailed profile recommendations come in Stage 3, once the target roles are agreed.
 
 ## Stage 2: Agree on the search criteria
 
@@ -36,23 +51,36 @@ Ask in one round, using multiple choice where possible:
 - Level: Senior, Staff, Principal or Manager
 - Location and work mode: city, hybrid, office or remote
 - Optional: target companies, pay floor, companies to avoid, visa needs, and any job links they've already found
+- **How they'd like to share their LinkedIn profile**, so you can review it in Stage 3. Make clear it's their choice:
+  - **View it together in the browser.** If Claude in Chrome is available, the user opens their own profile and you read that page with them. Only read the user's own profile: don't click, edit, scroll through other pages, visit anyone else's profile or run code on the site, and ask before each browser action.
+  - **Export it as a PDF** (from their profile's "More" menu, "Save to PDF") or paste the text.
 
 Call the number of roles they chose **N** below.
 
-## Stage 3: Find the top N roles
+## Stage 3: My recommendations for your LinkedIn profile
+
+Review the user's LinkedIn profile against the roles they're targeting, using the checklist in `references/profile-review.md`.
+
+1. Read the profile the way the user chose in Stage 2. If they'd rather not share it, skip this stage and move on.
+2. Give your recommendations, most important first: the 3 to 5 changes that matter most for the target role and level, then smaller polish.
+3. Suggest wording for the headline and the opening lines of the About section. Use only experience the CV or profile actually shows, and never invent achievements, titles or numbers.
+4. Say what's already working, so they know to keep it.
+5. Close with one short message that makes clear these are only suggestions and that moving on is fine. For example: "These are my recommendations, and it's your call which ones, if any, you take on. If you'd like to talk any of them through, just say. Otherwise, shall I go ahead and find matching roles?" Wait for their reply before Stage 4. The user makes any edits themselves.
+
+## Stage 4: Find the top N roles
 
 1. Search the web for matching openings, and read companies' own careers pages and public job listings. Include any job links the user shares. Read each posting individually. Don't bulk-extract listings.
 2. Shortlist about 1.5–2 × N roles, then read the full posting for every role in the final N. For each one, record the company, title, posting URL, location and work mode, pay if listed, level and years required, must-have skills, and date posted.
 3. Present the top N, ranked. For each one give 2–3 lines on why it fits, mapped to the candidate's actual experience. Include requirements they might not meet and any caveats.
 4. If you can't find N strong matches, say how many you found and why, and offer to widen the search. Never pad the list.
 
-## Stage 4: Recommend who to contact
+## Stage 5: Recommend who to contact
 
 Recommend a few specific people for each role, found through ordinary web search, so the user doesn't have to do the searching.
 
 1. **Decide who to look for.** For each company, work out the best kinds of people to approach, for example a technical recruiter who hires for that team or region, or the hiring manager or an engineer on the team.
 2. **Find them with web search.** Run a few targeted web searches per company, such as `<Company> technical recruiter <region>` or `<Company> <team> engineering manager`. Public sources include search-result titles and snippets (which often show LinkedIn headlines), the company's own website and team pages, conference talks, blog posts and press pages.
-   - Use only what the search results and public pages show. Don't open, fetch or browse LinkedIn profile pages, and don't run code against any site.
+   - Use only what the search results and public pages show. Don't open, fetch or browse the contacts' LinkedIn profile pages, and don't run code against any site.
    - Keep it small: recommend **2–3 people per role** at most, and stop searching once you have them.
    - Record only each person's name, professional title, company, a public link (the search-result link is fine), and where you found them.
 3. **Check relevance.** Prefer people whose title clearly matches the role's team, function or region. Skip anyone whose connection to the role is unclear. Never guess at someone's title or team.
@@ -61,13 +89,13 @@ Recommend a few specific people for each role, found through ordinary web search
 6. **Suggest an order:** a referral from someone they know, then a warm introduction through a mutual connection, then the most relevant recruiter or hiring manager.
 7. If the user shares people they found themselves, include them alongside your recommendations and help prioritise.
 
-## Stage 5: Deliver the job and contacts spreadsheet
+## Stage 6: Deliver the job and contacts spreadsheet
 
 Build one spreadsheet the user can keep, sort and come back to. Use Claude's Sheets artifact type if this session offers it, because the user can save it as an Excel file. If the user asks for an Excel file directly, or Sheets isn't available, create an Excel spreadsheet instead, following any spreadsheet skill this session offers.
 
-Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold the people recommended in Stage 4 (name, title, link and source only) and any the user added. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
+Follow the column layout in `references/spreadsheet-layout.md`. Contact columns hold the people recommended in Stage 5 (name, title, link and source only) and any the user added. Share the spreadsheet with a one-line summary, then ask who they'd like to write to first.
 
-## Stage 6: Draft messages for the user to send
+## Stage 7: Draft messages for the user to send
 
 1. Ask which contact to start with, and whether it's a connection note (up to 300 characters), a longer message, or a referral request to someone they already know.
 2. Write the draft using `references/outreach-messages.md`: name the specific role, give one or two lines of evidence that match the posting, mention a mutual connection only if it's real, end with one clear ask, and include the easy-decline line.

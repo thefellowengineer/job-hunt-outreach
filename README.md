@@ -4,11 +4,12 @@ A job search and recruiter outreach buddy for Claude. Say "help me find a job" o
 
 ## Use it
 
-Share your CV or the text of your LinkedIn profile and tell Claude what you're looking for. Claude reviews your profile, finds roles that fit from public job listings and company careers pages, and explains why each one matches. For each role it suggests two or three relevant people to contact, such as the recruiter for that team, found through ordinary web search. It then builds a spreadsheet of roles and contacts, drafts one personal message at a time for you to edit and send, and keeps an outreach tracker.
+Share your CV and tell Claude what you're looking for. Claude then recommends improvements to your LinkedIn profile for the roles you're targeting. You choose how to share the profile: view it together in your browser with Claude in Chrome, or export it as a PDF. It's your call which recommendations you take on. Claude then finds roles that fit from public job listings and company careers pages, and explains why each one matches. For each role it suggests two or three relevant people to contact, such as the recruiter for that team, found through ordinary web search. It then builds a spreadsheet of roles and contacts, drafts one personal message at a time for you to edit and send, and keeps an outreach tracker.
 
 Example prompts:
 
 - "Here's my CV. Find me 8 senior backend engineering roles in the US that fit."
+- "Review my LinkedIn profile for Staff Engineer roles and tell me what to change."
 - "For the top 5 roles, recommend 2 or 3 people I could message, and tell me who to approach first."
 - "Draft a short note to the recruiter for the Staff Software Engineer role at Contoso Cloud."
 
@@ -18,7 +19,7 @@ Every first message includes an easy way to decline. Claude suggests at most one
 
 ## Data
 
-The plugin is written instructions only and stores nothing itself. It uses what you share in the conversation and public information from the web. For suggested contacts it notes only name, title, company and a public link. It never opens LinkedIn profile pages or collects content from any platform, and it sends nothing to the plugin author or any other service. Your conversations and spreadsheets stay in your Claude account. It's intended for adults.
+The plugin is written instructions only and stores nothing itself. It uses what you share in the conversation and public information from the web. For suggested contacts it notes only name, title, company and a public link. It only views your own LinkedIn profile, and only if you choose to share it in your browser. It never opens other people's profiles or collects content from any platform, and it sends nothing to the plugin author or any other service. Your conversations and spreadsheets stay in your Claude account. It's intended for adults.
 
 ## Help
 
