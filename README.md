@@ -4,6 +4,8 @@ A job search and recruiter outreach buddy for Claude. Say "help me find a job" o
 
 ## Use it
 
+The quickest start is: "Help me find a job. Here's my resume." Attach your resume or CV, or paste the text of your LinkedIn profile. You can also ask for just one step, such as a message to a recruiter. If Claude answers without starting the workflow, say "use Job Hunt Outreach".
+
 Share your CV and tell Claude what you're looking for. Claude then recommends improvements to your LinkedIn profile for the roles you're targeting. You choose how to share the profile: view it together in your browser with Claude in Chrome, or export it as a PDF. It's your call which recommendations you take on. Claude then finds roles that fit from public job listings and company careers pages, and explains why each one matches. For each role it suggests two or three relevant people to contact, such as the recruiter for that team, found through ordinary web search. It then builds a spreadsheet of roles and contacts, drafts one personal message at a time for you to edit and send, and keeps an outreach tracker.
 
 Example prompts:
