@@ -25,7 +25,7 @@ The plugin is written instructions only and stores nothing itself. It uses what 
 
 ## Help
 
-If Claude finds fewer roles than you asked for, ask it to widen the search. Job postings and people's roles change, so check each one before you act on it. To report a problem, use the Issues tab of this plugin's repository.
+If Claude finds fewer roles than you asked for, ask it to widen the search. Several roles at one company count as one towards your number, and each still gets its full details. Job postings and people's roles change, so check each one before you act on it. To report a problem, use the Issues tab of this plugin's repository.
 
 ## Licence
 

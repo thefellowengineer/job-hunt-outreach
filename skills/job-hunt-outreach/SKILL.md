@@ -40,14 +40,14 @@ Before Stage 1, tell the user in a few short lines how you'll work together, so 
 ## Stage 1: Understand the candidate
 
 1. Read the user's CV if it's attached. If they haven't shared one, ask for it.
-2. Summarise briefly: current and past roles, years of experience, domain strengths, and standout evidence such as metrics.
+2. Summarise briefly: current and past roles, years of experience, domain strengths, and standout evidence such as metrics. Name their **strongest specialism**: the area with the most recent, best-evidenced work. If a second area is close, name that too.
 3. Flag only obvious CV issues such as typos or inconsistent dates. Detailed profile recommendations come in Stage 3, once the target roles are agreed.
 
 ## Stage 2: Agree on the search criteria
 
 Ask in one round, using multiple choice where possible:
-- **How many roles they want** (default 5). Accept any number they give.
-- Role type: the user's specialism, adjacent areas, or any strong fit
+- **How many roles they want** (default 5). Accept any number they give. Several roles at the same company count as one.
+- Role type: their strongest specialism (name it, for example "payments backend"), adjacent areas, or any strong fit. Their choice always wins. If they don't choose, use the strongest specialism.
 - Level: Senior, Staff, Principal or Manager
 - Location and work mode: city, hybrid, office or remote
 - **Right to work:** do they already have the right to work in the target location, or will they need visa sponsorship?
@@ -56,7 +56,7 @@ Ask in one round, using multiple choice where possible:
   - **View it together in the browser.** If Claude in Chrome is available, the user opens their own profile and you read that page with them. Only read the user's own profile: don't click, edit, scroll through other pages, visit anyone else's profile or run code on the site, and ask before each browser action.
   - **Export it as a PDF** (from their profile's "More" menu, "Save to PDF") or paste the text.
 
-Call the number of roles they chose **N** below.
+Call the number they chose **N** below. Because roles at the same company count as one, N is the number of companies, and the list can hold more than N roles.
 
 ## Stage 3: My recommendations for your LinkedIn profile
 
@@ -71,15 +71,18 @@ Review the user's LinkedIn profile against the roles they're targeting, using th
 ## Stage 4: Find the top N roles
 
 1. Search the web for matching openings, and read companies' own careers pages and public job listings. Include any job links the user shares. Read each posting individually. Don't bulk-extract listings.
-2. Shortlist about 1.5–2 × N roles, then read the full posting for every role in the final N. For each one, record the company, title, posting URL, location and work mode, pay if listed, level and years required, must-have skills, and date posted.
+   - Start with the role type agreed in Stage 2, and try the different job titles companies use for it. Move to adjacent areas only if that doesn't give strong matches at N companies.
+2. Shortlist about 1.5–2 × N roles, counting each company once, then read the full posting for every role you'll present. For each one, record the company, title, posting URL, location and work mode, pay if listed, level and years required, must-have skills, and date posted.
    - If the user needs visa sponsorship, check each posting for what it says about sponsorship. Prefer roles that offer it, and record "Sponsorship: offered", "not offered" or "not stated" for each role. Never assume a company sponsors when the posting doesn't say so.
-3. Present the top N, ranked. For each one give 2–3 lines on why it fits, mapped to the candidate's actual experience. Include requirements they might not meet and any caveats.
-4. If you can't find N strong matches, say how many you found and why, and offer to widen the search. Never pad the list.
-5. Then go straight on to Stage 5 for the roles you've presented. Tell the user you're now looking for people they could contact. Don't wait to be asked, and don't skip it.
+3. Sort the roles into strong matches and stretches. A role is a **strong match** when its main work is in the agreed role type, its level fits, and the CV shows every requirement the posting calls essential. If an essential requirement is missing, it's a **stretch**, however good the company is. A stretch role never counts towards N on its own.
+4. **Count companies, not openings.** Several roles at one company count as one towards N, and there's no limit on how many you include. Give every one its own full entry in the same format as the rest: fit, gaps, contacts and spreadsheet row. For example, if N is 5 and one company has 3 matching roles, present 5 companies and 7 roles. A company counts only if it has at least one strong match. Include its stretch roles too if they miss just one essential requirement, and label them "Stretch".
+5. Present the top N, ranked by each company's best match, with the agreed role type before adjacent areas. Keep roles at the same company together, and say how many companies and roles there are in total. For each one give 2–3 lines on why it fits, mapped to the candidate's actual experience. Include requirements they might not meet and any caveats. If few or none of the roles are in their strongest specialism and they didn't ask for something else, say so and explain why.
+6. If you can't find strong matches at N companies, present the ones you have, say how many you found and why, and offer to widen the search. Never fill the gap with companies that only have stretch roles. You can name up to 2 of those separately, with the missing requirement, and add them only if the user wants them.
+7. Then go straight on to Stage 5 for the roles you've presented. Tell the user you're now looking for people they could contact. Don't wait to be asked, and don't skip it.
 
 ## Stage 5: Recommend who to contact
 
-Recommend a few specific people for each role, found through ordinary web search, so the user doesn't have to do the searching. **This stage is required.** Run the contact searches for every role in the top N, one company at a time, before building the spreadsheet. Don't replace the search with general advice such as "look for a recruiter at this company".
+Recommend a few specific people for each role, found through ordinary web search, so the user doesn't have to do the searching. **This stage is required.** Run the contact searches for every role you presented, one company at a time, before building the spreadsheet. Roles at the same company each get their own contacts. The same person can appear for more than one role if they fit both. Don't replace the search with general advice such as "look for a recruiter at this company".
 
 1. **Decide who to look for.** For each company, work out the best kinds of people to approach, for example a technical recruiter who hires for that team or region, or the hiring manager or an engineer on the team.
 2. **Find them with web search.** Run a few targeted web searches per company, such as `<Company> technical recruiter <region>` or `<Company> <team> engineering manager`. Public sources include search-result titles and snippets (which often show LinkedIn headlines), the company's own website and team pages, conference talks, blog posts and press pages.
@@ -103,7 +106,7 @@ Follow the column layout in `references/spreadsheet-layout.md`. Contact columns 
 1. Ask which contact to start with, and whether it's a connection note (up to 300 characters), a longer message, or a referral request to someone they already know.
 2. Write the draft using `references/outreach-messages.md`: name the specific role, give one or two lines of evidence that match the posting, mention a mutual connection only if it's real, end with one clear ask, and include the easy-decline line.
 3. Show the draft and revise it until the user is happy. The user copies it and sends it themselves.
-4. Move on to the next contact. Keep each message individual.
+4. Move on to the next contact. Keep each message individual. If the same person is the contact for several roles, write them one message that names those roles, not one message per role.
 
 ## Finishing: the outreach tracker
 

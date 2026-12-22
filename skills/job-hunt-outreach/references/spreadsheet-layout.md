@@ -6,7 +6,7 @@ One row per role, in rank order.
 
 | Column | What goes in it |
 |---|---|
-| Rank | 1 to N |
+| Rank | 1 to N, one number per company. If a company has several roles, give each its own row, next to each other, numbered 2a, 2b, 2c |
 | Company | Company name |
 | Job title | Exact title from the posting |
 | Posting link | Clickable URL to the job posting (preferably the company's careers page) |
@@ -15,7 +15,7 @@ One row per role, in rank order.
 | Level and years required | For example "Staff, 10+ years" |
 | Date posted | As shown on the posting, or "Not listed" |
 | Why it's a match | 1–2 sentences tied to the candidate's real experience |
-| Gaps or caveats | Requirements they may not meet, content warnings, office days |
+| Gaps or caveats | Start with "Stretch" if an essential requirement is missing. Requirements they may not meet, content warnings, office days |
 | Visa sponsorship | Only if the user needs sponsorship: "Offered", "Not offered" or "Not stated", as the posting says |
 | Recommended contacts | 2–3 people found through web search in Stage 5: name, title, public link and source. If none were found, write "No strong match found" and the searches tried |
 | Warm routes to check | Reminder to look for mutual connections, former colleagues or alumni at the company |
