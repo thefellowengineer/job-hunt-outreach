@@ -1,6 +1,6 @@
 {
   "name": "job-hunt-outreach",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Job search and recruiter outreach buddy. Say \"help me find a job\" or \"who should I reach out to?\" and it matches jobs to your resume or CV, recommends improvements to your LinkedIn profile for the roles you're targeting, suggests recruiters and hiring managers to contact, writes personalised networking and referral messages you send yourself, and tracks every application and follow-up in a spreadsheet.",
   "author": {
     "name": "Tamanna Gupta | The Fellow Engineer"
@@ -8,6 +8,7 @@
   "homepage": "https://github.com/thefellowengineer/job-hunt-outreach",
   "repository": "https://github.com/thefellowengineer/job-hunt-outreach",
   "license": "CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "job search",
     "job hunt",
